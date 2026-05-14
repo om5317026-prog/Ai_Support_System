@@ -1,0 +1,17 @@
+INFO:     Started server process [19512]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:59286 - "GET / HTTP/1.1" 200 OK
+[LLM ERROR] Client error '404 Not Found' for url 'http://localhost:11434/api/generate'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:     127.0.0.1:59289 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50398 - "OPTIONS /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50398 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65408 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57896 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51730 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51859 - "OPTIONS /chat HTTP/1.1" 200 OK
+[LLM ERROR] timed out
+INFO:     127.0.0.1:51859 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61708 - "POST /chat HTTP/1.1" 200 OK
